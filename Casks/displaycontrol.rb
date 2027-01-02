@@ -2,8 +2,7 @@ cask "displaycontrol" do
   version "1.0"
   sha256 "34b1c8bfa46e32c187897451114ddaa07af3142dcb8236e7abaffe9f2b0e96fd"
 
-  url "https://github.com/Piotr-Brzeski/displaycontrol-releases/releases/download/v#{version}/DisplayControl-#{version}.zip",
-      verified: "github.com/Piotr-Brzeski/displaycontrol-releases/"
+  url "https://github.com/Piotr-Brzeski/displaycontrol-releases/releases/download/v#{version}/DisplayControl-#{version}.zip"
   name "DisplayControl"
   desc "Menu bar app for enabling and disabling displays"
   homepage "https://brzeski.net/displaycontrol/"
