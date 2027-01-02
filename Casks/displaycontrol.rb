@@ -2,13 +2,14 @@ cask "displaycontrol" do
   version "1.0"
   sha256 "34b1c8bfa46e32c187897451114ddaa07af3142dcb8236e7abaffe9f2b0e96fd"
 
-  url "https://brzeski.net/displaycontrol/download/DisplayControl-#{version}.zip"
+  url "https://github.com/Piotr-Brzeski/displaycontrol-releases/releases/download/v#{version}/DisplayControl-#{version}.zip",
+      verified: "github.com/Piotr-Brzeski/displaycontrol-releases/"
   name "DisplayControl"
   desc "Menu bar app for enabling and disabling displays"
   homepage "https://brzeski.net/displaycontrol/"
 
   livecheck do
-    url "https://brzeski.net/displaycontrol/download/latest.json"
+    url "https://github.com/Piotr-Brzeski/displaycontrol-releases/releases/latest/download/latest.json"
     strategy :json do |json|
       json["version"]
     end
