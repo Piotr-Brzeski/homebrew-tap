@@ -1,6 +1,6 @@
 cask "displaycontrol" do
-  version "1.0"
-  sha256 "34b1c8bfa46e32c187897451114ddaa07af3142dcb8236e7abaffe9f2b0e96fd"
+  version "1.1"
+  sha256 "9e895339cefd5900ffc228defe2eeb71725c27c52427927a6e6b48e187067d64"
 
   url "https://github.com/Piotr-Brzeski/displaycontrol-releases/releases/download/v#{version}/DisplayControl-#{version}.zip"
   name "DisplayControl"
